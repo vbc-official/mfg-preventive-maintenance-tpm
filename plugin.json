@@ -1,0 +1,17 @@
+{
+  "name": "mfg-preventive-maintenance-tpm",
+  "displayName": "Thiết lập lịch Bảo trì phòng ngừa và Bảo trì năng suất toàn diện (TPM)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-preventive-maintenance-tpm",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết lập lịch Bảo trì phòng ngừa và Bảo trì năng suất toàn diện (TPM) - Chuyển đổi từ bảo trì chữa cháy (chờ hỏng mới sửa) sang Bảo trì phòng ngừa (PM) | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-preventive-maintenance-tpm cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-preventive-maintenance-tpm"
+  ]
+}
